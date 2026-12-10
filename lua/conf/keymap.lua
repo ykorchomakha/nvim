@@ -25,6 +25,9 @@ local keys = {
     ['horizontal_split'] = '<leader>ws',
     ['vertical_split'] = '<leader>wv',
 
+    -- buffers
+    ['buffer_delete'] = '<leader>bk',
+
     -- files
     ['save_file'] = '<leader>ff',
     ['save_all_files'] = '<leader>fs',
@@ -79,6 +82,8 @@ vim.keymap.set('n', keys['next_window'], '<C-w><C-w>')
 vim.keymap.set('n', keys['close_window'], ':q<CR>')
 vim.keymap.set('n', keys['horizontal_split'], ':split<CR><C-w>j')
 vim.keymap.set('n', keys['vertical_split'], ':vsplit<CR><C-w>l')
+
+vim.keymap.set('n', keys['buffer_delete'], ':bdelete<CR>')
 
 vim.keymap.set('n', keys['save_file'], ':w<CR>')
 vim.keymap.set('n', keys['save_all_files'], ':wa<CR>')
