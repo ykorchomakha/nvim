@@ -198,4 +198,9 @@ require('lazy').setup({
     -- {
     --     "RRethy/vim-illuminate"
     -- },
+    {
+        'mrcjkb/rustaceanvim',
+        version = '^9',
+        lazy = false,
+    },
 })
