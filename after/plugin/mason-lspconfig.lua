@@ -4,7 +4,6 @@ require('mason-lspconfig').setup(
         ensure_installed = {
             'clangd',
             'gopls',
-            'jdtls',
             'kotlin_lsp',
             'lua_ls',
             'pyright',

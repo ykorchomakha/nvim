@@ -48,7 +48,13 @@ require('lazy').setup({
         }
     },
     -- Java extras
-    { 'mfussenegger/nvim-jdtls' },
+    {
+        'nvim-java/nvim-java',
+        config = function()
+            require('java').setup()
+            vim.lsp.enable('jdtls')
+        end,
+    },
     -- Autocompletion
     {
         'hrsh7th/nvim-cmp',
